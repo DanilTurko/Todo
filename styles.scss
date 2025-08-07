@@ -1,0 +1,115 @@
+h1{
+    font-size: 25px;
+    margin: 15px 0px;
+}
+.none{
+    display: none;
+}
+body{
+    background-color: #58a3c7;
+}
+.main{
+    display: flex;
+    justify-content: center;
+    width: 100vw;
+    align-items: center ;
+}
+.mainTodolist{
+    width: 50%;
+    background-color: aliceblue;
+    height: 600px;
+
+}
+.todolistName{
+    display: flex;
+    justify-content: center;
+    color: rgb(95, 93, 93);
+}
+.container-InputTask{
+    margin: 0 20px;
+    width: 100%;
+
+    .list{
+        max-height: 400px;
+        overflow-y: auto;
+    }
+    .inputTask{
+        display: flex;
+        justify-content: center;
+        gap: 10px;
+        align-items: center;
+    
+        .inputTask___input{
+            width:  370px;
+            height: 40px;
+            border: 1px solid #58a3c7;
+            outline: none;
+        }
+        .inputTask___button{
+            border: 0;
+            background-color: #58a3c7;
+            color: aliceblue;
+            width: 50px;
+            height: 45px;
+            font-size: 20px;
+        }
+    }
+
+}
+
+.list{
+    list-style: none;
+    align-items: center;
+    .contList{
+        display: flex;
+        justify-content: center;    
+        
+        li{
+            .completedTask{
+                text-decoration: line-through;
+            }
+            .contlist___paragph{
+                display: flex;
+                justify-content: space-between;
+                align-items: center;
+               
+
+                .checkbox {
+                    width: 40px;
+                    height: 40px;
+                    font-size: 24px;
+                    border: none;
+                    background: #f2f2f2;
+                    border-radius: 10px;
+                    cursor: pointer;
+                    margin: 5px;
+                  }
+                  
+                  .success {
+                    color: #4caf50;
+                  }
+                  
+                  .error {
+                    color: #f44336;
+                  }
+                  
+
+                p{
+                    margin: 0;
+                    padding: 0;
+                }
+            }
+
+            
+            hr{
+                width: 470px;
+                border: 1px solid rgb(213, 197, 197);
+                transform: scaleX(.9); /* 80% от ширины */
+                transform-origin: left; /* линия будет "сжиматься" справа */
+            }
+        }
+    }
+    
+
+        
+}
